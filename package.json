@@ -2,14 +2,14 @@
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@mui/icons-material": "^9.3.1",
-    "@mui/material": "^9.3.1",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
+    "@mui/icons-material": "^9.6.0",
+    "@mui/material": "^9.6.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.7",
     "react-scripts": "^5.0.1",
-    "react-toastify": "^11.1.0",
-    "sass": "^1.103.1"
+    "react-toastify": "^11.2.0",
+    "sass": "^1.109.0"
   },
   "scripts": {
     "start": "react-scripts start",
